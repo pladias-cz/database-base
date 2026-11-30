@@ -1,4 +1,4 @@
-FROM postgis/postgis:18-master@sha256:620f1f1ffb479ffbda686dbfde113557a9859cdf9de0f86683b0702846915107
+FROM postgis/postgis:18-master@sha256:d7fc3046d1689e4b6f5ade7125b6930245f9c48ab8b51b1ff1305b4a7c402045
 
 LABEL org.opencontainers.image.source=https://github.com/pladias-cz/database-base
 LABEL org.opencontainers.image.description="Postgres/PostGIS base image for Pladias.cz platform"
